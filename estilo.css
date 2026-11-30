@@ -1,0 +1,29 @@
+@font-face { font-family: Bricolage; src: url(bricolage.ttf); font-weight: 200 800; font-display: swap }
+:root { --fundo: #101415; --sup: #1a2021; --texto: #eef3f2; --sec: #a3b1b0; --linha: #2c3536; --verde: #4fe0c0 }
+* { box-sizing: border-box }
+html { -webkit-text-size-adjust: 100% }
+body { margin: 0 auto; max-width: 1040px; padding: 24px; background: var(--fundo); color: var(--texto); font: 17px/1.6 system-ui, sans-serif }
+h1, h2, h3, .marca { font-family: Bricolage, system-ui, sans-serif; line-height: 1.15; text-wrap: balance }
+a { color: var(--verde); text-underline-offset: 3px }
+a:focus-visible { outline: 2px solid var(--verde); outline-offset: 4px }
+header, footer { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center }
+header { justify-content: space-between }
+.marca { display: flex; gap: 12px; align-items: center; font-size: 22px; font-weight: 700; color: var(--texto); text-decoration: none }
+.marca img { width: 40px; height: 40px }
+footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--linha); color: var(--sec); font-size: 15px }
+.inicio { display: grid; grid-template-columns: 1fr 300px; gap: 64px; align-items: center; margin: 56px 0 72px }
+h1 { font-size: clamp(34px, 6vw, 56px); margin: 0 0 20px }
+.inicio p { font-size: 20px; color: var(--sec); max-width: 34em }
+figure { margin: 0 } figcaption { color: var(--sec); font-size: 14px; margin-top: 10px; text-align: center }
+.tela { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto; border-radius: 24px; border: 1px solid var(--linha) }
+.como { display: grid; grid-template-columns: 300px 1fr; gap: 64px; align-items: center }
+h2 { font-size: 28px; margin: 0 0 16px } h3 { font-size: 20px; margin: 24px 0 4px }
+.como p { margin: 0; color: var(--sec) }
+.texto { max-width: 720px; margin: 48px auto 0 } .texto h1 { font-size: 40px } .texto h2 { margin: 40px 0 8px; font-size: 24px }
+.texto li { margin: 6px 0 } .nota { color: var(--sec) }
+@media (max-width: 780px) {
+  body { padding: 16px }
+  .inicio, .como { grid-template-columns: 1fr; gap: 40px }
+  .inicio { margin: 40px 0 64px }
+  .como div { order: -1 }
+}
